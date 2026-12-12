@@ -5,6 +5,7 @@ Aplicación de escritorio (Windows Forms, C# y .NET 10) del Proyecto Integrador 
 Esta entrega corresponde a **POO II, Semana 7, Tarea 1**: personalización dinámica del menú principal según el rol del usuario, con CRUD de las tablas **Socios** y **Clases**.
 
 **Autor:** Grupo #4 · **Carrera:** Ingeniería de Software, Uniandes
+**Hecho por Alexis Vera y Cesar Pillajo**
 
 ## Tecnologías
 - C# con .NET 10 y Windows Forms
