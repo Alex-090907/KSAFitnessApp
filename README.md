@@ -68,19 +68,34 @@ Si el servidor de base de datos está en otra computadora, cambiar `Servidor` en
 ## Evidencias
 
 ### Inicio de sesión
+
 <img width="258" height="280" alt="Captura de pantalla 2026-12-10 161241" src="https://github.com/user-attachments/assets/c1106967-87ca-422f-9e51-0eadb18d7ea9" />
 
 ### Menú del Administrador
+
 <img width="258" height="280" alt="Captura de pantalla 2026-12-10 161241" src="https://github.com/user-attachments/assets/eeb41bd6-4671-4d03-87a7-09adbbb74906" />
+
 ### Menú del Encargado
+
 <img width="528" height="362" alt="Captura de pantalla 2026-12-10 161330" src="https://github.com/user-attachments/assets/09663360-7bd2-4a74-a514-43081b036aef" />
+
 ### Menú de Consulta
+
 <img width="527" height="362" alt="Captura de pantalla 2026-12-10 161348" src="https://github.com/user-attachments/assets/806ff982-3e52-4445-8bf4-cb1df85b2cf6" />
+
 ### Socios con rol Encargado (Eliminar deshabilitado)
+
 <img width="628" height="454" alt="Captura de pantalla 2026-12-10 161433" src="https://github.com/user-attachments/assets/e41270d8-80d3-40eb-985f-29729fbbde3d" />
+
 ### Socios con rol Consulta (solo lectura)
+
 <img width="625" height="452" alt="Captura de pantalla 2026-12-10 161411" src="https://github.com/user-attachments/assets/e692b200-0222-49b8-ad84-e4d8046afdae" />
+
 ### Clases (CRUD)
+
 <img width="626" height="454" alt="Captura de pantalla 2026-12-10 161509" src="https://github.com/user-attachments/assets/3bd9e59e-c7b2-425f-a942-eec61d386ad1" />
+
 ### Registro de accesos denegados (`seguridad.log`)
+
 <img width="879" height="557" alt="Captura de pantalla 2026-12-10 161716" src="https://github.com/user-attachments/assets/73cb7b51-750d-47f1-b743-ae2e84faa9b9" />
+
