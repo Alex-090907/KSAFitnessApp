@@ -69,6 +69,7 @@ Si el servidor de base de datos está en otra computadora, cambiar `Servidor` en
 
 ### Inicio de sesión
 <img width="258" height="280" alt="Captura de pantalla 2026-12-10 161241" src="https://github.com/user-attachments/assets/c1106967-87ca-422f-9e51-0eadb18d7ea9" />
+
 ### Menú del Administrador
 <img width="258" height="280" alt="Captura de pantalla 2026-12-10 161241" src="https://github.com/user-attachments/assets/eeb41bd6-4671-4d03-87a7-09adbbb74906" />
 ### Menú del Encargado
